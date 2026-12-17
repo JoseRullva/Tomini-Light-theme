@@ -1,0 +1,24 @@
+{
+  "name": "tomini-theme",
+  "icon": "images/icon.png",
+  "displayName": "Tomini Theme",
+  "description": "Light and minimalist theme with red accent",
+  "version": "1.0.0",
+  "publisher": "JoseRull",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Tomini Light",
+        "uiTheme": "vs",
+        "path": "./themes/tomini-light-color-theme.json"
+      }
+    ]
+  }
+}
