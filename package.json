@@ -12,6 +12,10 @@
   "categories": [
     "Themes"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/JoseRullva/Tomini-Light-theme.git"
+  },
   "contributes": {
     "themes": [
       {
